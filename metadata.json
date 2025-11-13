@@ -1,0 +1,5 @@
+{
+  "name": "React Bookstore",
+  "description": "A feature-rich online bookstore application built with React and Tailwind CSS. Users can browse, rate, and purchase books. An admin panel allows for managing the book inventory.",
+  "requestFramePermissions": []
+}
