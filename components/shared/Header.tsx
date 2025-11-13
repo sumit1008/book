@@ -40,7 +40,7 @@ const Header: React.FC = () => {
           <div className="flex items-center">
             <Link to="/" className="flex-shrink-0 flex items-center gap-2">
               <BookIcon />
-              <span className="text-xl font-bold text-gray-800 dark:text-white">React Bookstore</span>
+              <span className="text-xl font-bold text-gray-800 dark:text-white">Bookstore</span>
             </Link>
             <div className="hidden md:block">
               <div className="ml-10 flex items-baseline space-x-4">
