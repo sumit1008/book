@@ -57,7 +57,7 @@ const AppContent: React.FC = () => {
         </main>
         <footer className="bg-white dark:bg-gray-800 shadow mt-auto">
             <div className="container mx-auto p-4 text-center text-gray-600 dark:text-gray-400">
-                &copy; {new Date().getFullYear()} React Bookstore. All rights reserved.
+                &copy; {new Date().getFullYear()} Bookstore. All rights reserved.
             </div>
         </footer>
       </div>
